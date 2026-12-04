@@ -1,176 +1,100 @@
 
-
-\# 🔐 Password Strength Checker
-
-
+# 🔐 Password Strength Checker
 
 A Python-based password security application featuring real-time password analysis and secure password generation through a modern cybersecurity dashboard.
 
+## 📸 Application Preview
 
+![Password Strength Checker Dashboard](screenshots/password-checker-dashboard.png)
 
-\## ✨ Features
+## ✨ Features
 
+- Real-time password strength analysis
+- Password scoring based on five security checks
+- Password entropy calculation
+- Illustrative password-cracking time estimation
+- Common password detection
+- Repeated character detection
+- Predictable sequence detection
+- Personalized security recommendations
+- Secure password generation using Python's `secrets` module
+- Customizable password length (8–32 characters)
+- Uppercase, lowercase, numbers and special characters
+- Show/hide password functionality
+- Copy password to clipboard
+- Offline operation
 
+## 🛠️ Technologies Used
 
-\- Real-time password strength analysis
+- Python
+- CustomTkinter
+- Regular Expressions
+- Secrets Module
+- Math Module
+- String Module
+- Git and GitHub
 
-\- Password scoring based on five security checks
-
-\- Password entropy calculation
-
-\- Illustrative password-cracking time estimation
-
-\- Common password detection
-
-\- Repeated character and predictable sequence detection
-
-\- Personalized security recommendations
-
-\- Secure password generation using Python's `secrets` module
-
-\- Customizable password length and character types
-
-\- Show/hide password functionality
-
-\- Copy password to clipboard
-
-\- Offline operation
-
-
-
-\## 🛠️ Technologies Used
-
-
-
-\- Python
-
-\- CustomTkinter
-
-\- Regular Expressions
-
-\- Secrets Module
-
-\- Math and String Libraries
-
-
-
-\## 📁 Project Structure
-
-
+## 📁 Project Structure
 
 ```text
-
 Password-Strength-Checker/
-
 │
-
 ├── main.py
-
-├── password\_engine.py
-
+├── password_engine.py
 ├── requirements.txt
-
+├── README.md
 ├── .gitignore
-
-└── README.md
-
+│
+└── screenshots/
+    └── password-checker-dashboard.png
 ```
 
+## ⚙️ Installation and Setup
 
-
-\## ⚙️ Installation
-
-
-
-\### 1. Clone the repository
-
-
+### 1. Clone the repository
 
 ```bash
-
-git clone https://github.com/YOUR-USERNAME/Password-Strength-Checker.git
-
+git clone https://github.com/Parth050307/Password-Strength-Checker.git
 ```
 
-
-
-\### 2. Navigate to the project folder
-
-
+### 2. Navigate to the project directory
 
 ```bash
-
 cd Password-Strength-Checker
-
 ```
 
-
-
-\### 3. Install dependencies
-
-
+### 3. Install dependencies
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
-
-
-\### 4. Run the application
-
-
+### 4. Run the application
 
 ```bash
-
 python main.py
-
 ```
 
+## 🔒 Security Notes
 
+- Password analysis is performed locally.
+- Passwords are not transmitted to external servers.
+- Password generation uses Python's cryptographically secure `secrets` module.
+- Entropy and crack-time values are theoretical estimates, not guarantees of real-world security.
+- The application does not store password history.
 
-\## 🔒 Security Notes
-
-
-
-\- Password analysis is performed locally.
-
-\- Passwords are not transmitted to external servers.
-
-\- Password generation uses Python's cryptographically secure `secrets` module.
-
-\- Entropy and crack-time values are theoretical estimates, not guarantees of real-world security.
-
-\- The application does not store password history.
-
-
-
-\## 🎯 Project Objective
-
-
+## 🎯 Project Objective
 
 The objective of this project is to demonstrate password security concepts, Python GUI development, secure random password generation, and modular software design.
 
+## 👨‍💻 Developer
 
-
-\## 👨‍💻 Developer
-
-
-
-\*\*Parth Jethwa\*\*
-
-
+**Parth Jethwa**
 
 Computer Engineering Student
 
+GitHub: [Parth050307](https://github.com/Parth050307)
 
-
-\## 📜 License
-
-
+## 📜 License
 
 This project is available under the MIT License.
-
-
-
